@@ -1,0 +1,84 @@
+
+.contact {
+  background-color: #f0f0f0;
+  padding: 40px 20px;
+  border-radius: 12px;
+  text-align: center;
+  color: #444;
+}
+
+.contact h1 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #ca6a68;
+}
+
+.contact p {
+  font-size: 15px;
+  margin-bottom: 20px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #ca6a68;
+}
+
+.contact a {
+  color: #444;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.contact-card {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  padding: 20px;
+  border: 1px solid #ca6a68;
+  border-radius: 15px;
+ 
+}
+
+.lin, .git {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.lin {
+  background-color: #0077b5;
+  color: #fff;
+}
+
+.lin:hover {
+  background-color: #005f8f;
+}
+
+.git {
+  background-color: #24292e;
+  color: #fff;
+}
+
+.git:hover {
+  background-color: #000;
+}
+
+@media (max-width: 480px) {
+  .contact-links {
+    flex-direction: column;
+    align-items: center;
+  }
+  .lin, .git {
+    width: 200px;
+    text-align: center;
+  }
+}

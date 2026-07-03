@@ -1,0 +1,81 @@
+.skills {
+  padding: 40px 20px;
+
+}
+
+.skills-container {
+  display: flex;
+  gap : 25px;
+  flex-wrap: wrap;
+}
+.skills h1{
+  color: #ca6a68;
+    margin-bottom: 30px;
+
+}
+.skill-card {
+  text-align: center;
+  flex: 1;
+  padding: 28px;
+  border-radius: 18px;
+  border: 2px solid#ca6a68;
+  transition: all 0.3s ease;
+  padding: 20px 0;
+
+
+}
+
+
+
+.skill-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;        /* THIS is where gap needs to live */
+}
+
+.skills-list li {
+  display: inline-block;
+  background-color: #f0f0f0;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  border: 1px solid #e4e4e4;
+  color: #496f98;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .skills-container {
+    gap: 1.5rem;
+  }
+  .skill-card {
+    width: 240px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .skills {
+    padding: 3rem 1rem;
+  }
+  .skills h2 {
+    font-size: 1.8rem;
+  }
+  .skills-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .skill-card {
+    width: 100%;
+    max-width: 320px;
+  }
+}
